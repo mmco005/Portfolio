@@ -1,0 +1,87 @@
+/* Coquette Pink Color Palette */
+:root {
+  --primary-pink: #f8a8d8;
+  --dark-pink: #d997b8;
+  --light-pink: #ffc0e0;
+  --pale-pink: #ffe8f5;
+  --cream: #fff5f9;
+  --text-dark: #2d1b3d;
+  --accent-gold: #f4d4a8;
+  --white: #ffffff;
+  --shadow: rgba(216, 151, 184, 0.2);
+
+  --sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --heading: 'Playfair Display', serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/1.6 var(--sans);
+  letter-spacing: 0.3px;
+  color-scheme: light;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, var(--cream) 0%, var(--pale-pink) 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, var(--cream) 0%, var(--pale-pink) 100%);
+  color: var(--text-dark);
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+h1 {
+  font-size: 3.5rem;
+  letter-spacing: -0.5px;
+  margin: 32px 0;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: var(--dark-pink);
+}
+
+p {
+  margin: 0;
+  color: var(--text-dark);
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--dark-pink);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: rgba(248, 168, 216, 0.15);
+}
