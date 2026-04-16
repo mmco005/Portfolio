@@ -3,11 +3,37 @@
   background: linear-gradient(135deg, var(--pale-pink) 0%, var(--light-pink) 100%);
 }
 
+@media (max-width: 768px) {
+  .contact {
+    padding: 50px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    padding: 30px 15px;
+  }
+}
+
 .contact .section-title {
   text-align: center;
   margin-bottom: 60px;
   font-size: 2.5rem;
   color: var(--dark-pink);
+}
+
+@media (max-width: 768px) {
+  .contact .section-title {
+    margin-bottom: 40px;
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact .section-title {
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+  }
 }
 
 .contact-content {
@@ -17,6 +43,25 @@
   max-width: 1200px;
   margin: 0 auto;
   align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .contact-content {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-content {
+    gap: 20px;
+  }
 }
 
 .contact-info {
@@ -29,6 +74,18 @@
   margin-bottom: 1rem;
 }
 
+@media (max-width: 768px) {
+  .contact-info h3 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info h3 {
+    font-size: 1.1rem;
+  }
+}
+
 .contact-info p {
   color: var(--text-dark);
   font-size: 1rem;
@@ -36,10 +93,29 @@
   margin-bottom: 2rem;
 }
 
+@media (max-width: 768px) {
+  .contact-info p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info p {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
 .contact-methods {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+}
+
+@media (max-width: 480px) {
+  .contact-methods {
+    gap: 1rem;
+  }
 }
 
 .method {
@@ -53,31 +129,11 @@
   transition: all 0.3s ease;
 }
 
-.method:hover {
-  transform: translateX(5px);
-  box-shadow: 0 4px 15px rgba(248, 168, 216, 0.2);
-}
-
-.method-icon {
-  font-size: 2rem;
-  min-width: 50px;
-}
-
-.method h4 {
-  color: var(--dark-pink);
-  font-size: 1rem;
-  margin-bottom: 0.3rem;
-}
-
-.method a {
-  color: var(--primary-pink);
-  text-decoration: none;
-  font-size: 0.95rem;
-  transition: all 0.3s ease;
-}
-
-.method a:hover {
-  color: var(--dark-pink);
+@media (max-width: 480px) {
+  .method {
+    padding: 1rem;
+    gap: 0.8rem;
+  }
 }
 
 .contact-form {
@@ -88,16 +144,18 @@
   animation: fadeInUp 0.8s ease-out 0.4s both;
 }
 
-.form-group {
-  margin-bottom: 1.8rem;
+@media (max-width: 768px) {
+  .contact-form {
+    padding: 2rem;
+  }
 }
 
-.form-group label {
-  display: block;
-  color: var(--dark-pink);
-  font-weight: 600;
-  margin-bottom: 0.6rem;
-  font-size: 0.95rem;
+@media (max-width: 480px) {
+  .contact-form {
+    padding: 1.5rem;
+    border-radius: 15px;
+  }
+}
 }
 
 .form-group input,
